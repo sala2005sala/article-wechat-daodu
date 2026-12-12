@@ -1,6 +1,6 @@
 # article-wechat-daodu
 
-> 版本：v1.0.0
+> 版本：v1.1.0
 > 将外部文章翻译整理后，创作导读性质公众号文章的通用工作流 Skill。
 
 ## 简介
@@ -9,14 +9,16 @@
 
 核心特点：
 - **7 步标准流程**：素材获取 → 翻译整理 → 提炼导读 → 配图生成 → 生成 HTML → 校验自检 → 发布归档
-- **13 项校验清单**：内容、HTML 兼容、图片、标签全覆盖
-- **公众号兼容铁律**：内置 border / font-weight / 色值等禁止项，粘贴不丢样式
+- **全量校验清单**：内容、HTML 粘贴兼容、图片、样式规格、代码块全覆盖（对齐 [[公众号HTML导出规范_存档]]，即原 KBDD_01 第 8 节，2026-12-04 已废止，仅作参考）
+- **公众号兼容铁律**：16 类禁止写法与替代方案，粘贴不丢样式
+- **图片与封面**：封面精确 2.35:1 双向裁剪、图注必填、单张配图 ≤500KB / 封面 ≤600KB 自动校验
 - **多平台适配**：Trae / Claude Code / Cursor / 通用大模型均可使用
 
 ## 目录结构
 
 ```
 article-wechat-daodu/
+├── SKILL.md                     ← Trae 根级入口（可直接加载）
 ├── README.md
 ├── LICENSE
 ├── VERSION
@@ -38,15 +40,14 @@ article-wechat-daodu/
 
 ### Trae
 
-1. 复制 `adapters/trae/SKILL.md` 为 Skill 根目录的 `SKILL.md`
-2. 将 `core/` 和 `assets/` 一并放入 Skill 目录
-3. Skill 目录结构：
-   ```
-   ~/.trae-cn/skills/article-wechat-daodu/
-   ├── SKILL.md          ← 来自 adapters/trae/SKILL.md
-   ├── core/
-   └── assets/
-   ```
+根级已有可加载的 `SKILL.md`，直接把整个目录放入技能目录即可：
+
+```
+~/.trae-cn/skills/article-wechat-daodu/
+├── SKILL.md
+├── core/
+└── adapters/
+```
 
 ### Claude Code
 
@@ -62,7 +63,7 @@ article-wechat-daodu/
 
 ## 版本
 
-当前版本：v1.0.0（见 `VERSION` 文件）
+当前版本：v1.1.0（见 `VERSION` 文件）
 
 ## 许可证
 
