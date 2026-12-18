@@ -1,3 +1,9 @@
+---
+tags:
+  - 类型/技能说明
+  - 状态/定稿
+---
+
 # Article WeChat Daodu — Claude Code 适配
 
 > 将外部文章翻译整理后创作公众号导读文章。

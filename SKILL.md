@@ -1,4 +1,7 @@
 ---
+tags:
+  - 类型/技能入口
+  - 状态/定稿
 name: article-wechat-daodu
 description: 将外部文章翻译整理后创作公众号导读文章，含7步流程、公众号粘贴兼容铁律与图片/封面校验。Use when the user asks to write an article daodu, turn an external article into a WeChat public account post, or create a daodu-style WeChat article. Do not use for original article writing or non-WeChat outputs.
 ---
