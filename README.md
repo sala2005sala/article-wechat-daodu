@@ -1,3 +1,9 @@
+---
+tags:
+  - 类型/技能说明
+  - 状态/定稿
+---
+
 # article-wechat-daodu
 
 > 版本：v1.1.0
@@ -38,16 +44,15 @@ article-wechat-daodu/
 
 ## 安装与使用
 
-### Trae
+### 装进本机
 
-根级已有可加载的 `SKILL.md`，直接把整个目录放入技能目录即可：
+认根级 `SKILL.md`（frontmatter 里 `name` + `description`）的客户端都能直接吃。本机只认一个池子：
 
+```bash
+git clone https://github.com/sala2005sala/article-wechat-daodu.git ~/.agents/skills/article-wechat-daodu
 ```
-~/.trae-cn/skills/article-wechat-daodu/
-├── SKILL.md
-├── core/
-└── adapters/
-```
+
+池子里是副本，要改就改库内真身，再跑 `deploy_skills.py` 覆盖过去。Trae、Claude Code、Cursor 的用户分别看 `adapters/` 下对应入口。
 
 ### Claude Code
 
